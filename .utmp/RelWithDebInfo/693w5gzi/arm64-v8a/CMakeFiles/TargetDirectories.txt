@@ -1,0 +1,5 @@
+C:/Users/LENOVO/Desktop/AR_CHANGING_TIRE/.utmp/RelWithDebInfo/693w5gzi/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/LENOVO/Desktop/AR_CHANGING_TIRE/.utmp/RelWithDebInfo/693w5gzi/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/LENOVO/Desktop/AR_CHANGING_TIRE/.utmp/RelWithDebInfo/693w5gzi/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/LENOVO/Desktop/AR_CHANGING_TIRE/.utmp/RelWithDebInfo/693w5gzi/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/LENOVO/Desktop/AR_CHANGING_TIRE/.utmp/RelWithDebInfo/693w5gzi/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
